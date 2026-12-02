@@ -10,3 +10,6 @@ Run with Python 3.11 or newer from the project root:
 ```
 python atlas.py
 ```
+
+The default view now shows unfinished tasks.
+Completed tasks are removed from the view.
